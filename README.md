@@ -39,4 +39,4 @@ A comprehensive, user-friendly Android application designed to help individuals 
 This project is for educational and personal use.
 
 ---
-*Maintained by Rohith0901*
+*Maintained by Sarravanamuthu*
